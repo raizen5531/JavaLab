@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 class Node {
@@ -68,6 +67,8 @@ public class Three {
             System.out.print(temp.data + " ");
             temp = temp.prev;
         }
+
+        sc.close();
     }
 }
 
