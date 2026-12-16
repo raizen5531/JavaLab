@@ -11,7 +11,7 @@ class Node {
     }
 }
 
-public class Main {
+public class Two {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -20,7 +20,6 @@ public class Main {
         Node head = null;
         Node tail = null;
 
-        // Create doubly linked list
         for (int i = 0; i < n; i++) {
             int value = sc.nextInt();
             Node newNode = new Node(value);
