@@ -16,7 +16,7 @@ public class Two {
             reversed += stack.pop();
         }
 
-        System.out.println("Original String: " + str);
-        System.out.println("Reversed String: " + reversed);
+        System.out.println("Original: " + str);
+        System.out.println("Reversed: " + reversed);
     }
 }
