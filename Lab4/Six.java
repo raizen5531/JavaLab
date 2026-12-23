@@ -3,21 +3,23 @@ import java.util.*;
 public class Six {
 
     public static String processString(String str) {
-        StringBuilder sb = new StringBuilder();
+        char[] arr = new char[str.length()];
+        int top = -1;
 
         for (int i = 0; i < str.length(); i++) {
             char ch = str.charAt(i);
 
             if (ch == '#') {
-                if (sb.length() > 0) {
-                    sb.deleteCharAt(sb.length() - 1);
+                if (top >= 0) {
+                    top--;
                 }
             } else {
-                sb.append(ch);
+                top++;
+                arr[top] = ch;
             }
         }
 
-        return sb.toString();
+        return new String(arr, 0, top + 1);
     }
 
     public static void main(String[] args) {
